@@ -1,0 +1,685 @@
+# JUGGLER keymap profile: classic.
+#
+# section.action = ["key", "alternate key"]
+# Keys: optional Ctrl-, Alt-, Shift- then F1-F12, Esc, Enter, Tab, Space, Backspace, Insert,
+# Delete, Home, End, PgUp, PgDn, Up, Down, Left, Right, PrtSc, Plus, Minus, or one character.
+# Character keys are written as the character typed (`?`, not Shift-/); letters match either case.
+#
+# Keys a stock GNOME desktop takes before the app sees them (Alt-F2, Alt-F4, Alt-F6, Alt-F7,
+# Alt-F8, Alt-F10) always have a second binding here. See docs/KEYS.md and Q-30.
+
+[global]
+back = ["Esc"]
+help = ["F1"]
+commit = ["F2"]
+next_field = ["Tab"]
+prev_field = ["Shift-Tab"]
+up = ["Up"]
+down = ["Down"]
+left = ["Left"]
+right = ["Right"]
+page_up = ["PgUp"]
+page_down = ["PgDn"]
+home = ["Home"]
+end = ["End"]
+first_row = ["Ctrl-Home"]
+last_row = ["Ctrl-End"]
+open = ["Enter"]
+toggle = ["Space"]
+insert = ["Insert"]
+delete = ["Delete"]
+pick_list = ["F5"]
+export = ["F9"]
+
+# Window-level keys; they work on every screen except `juggler doctor`.
+[app]
+font_bigger = ["Ctrl-=", "Ctrl-Plus"]
+font_smaller = ["Ctrl-Minus"]
+toggle_window = ["Alt-Enter"]
+
+# Menus: an option is chosen by its digit, the function key with the same number, or its
+# first letter (SPEC section 4).
+[main_menu]
+option_1 = ["1", "F1", "L"]   # Library
+option_2 = ["2", "F2", "M"]   # Music policy
+option_3 = ["3", "F3", "C"]   # Clocks
+option_4 = ["4", "F4", "S"]   # Schedulers
+option_5 = ["5", "F5", "U"]   # Utilities
+option_6 = ["6", "F6", "A"]   # Analysis
+option_7 = ["7", "F7", "P"]   # Print the log
+option_8 = ["8", "F8", "R"]   # Reports
+option_9 = ["9", "F9", "B"]   # Backup/restore
+
+[library_menu]
+option_1 = ["1", "F1", "A"]   # Add songs
+option_2 = ["2", "F2", "S"]   # Show/change
+option_3 = ["3", "F3", "M"]   # Mass changer
+option_4 = ["4", "F4", "B"]   # Browse/conditional changer
+option_5 = ["5", "F5", "D"]   # Delete songs
+option_6 = ["6", "F6", "P"]   # Packet management
+option_7 = ["7", "F7", "T"]   # Theme management
+option_8 = ["8", "F8", "R"]   # Reorder a category/level
+option_9 = ["9", "F9", "U"]   # Library management utilities
+
+[policy_menu]
+option_1 = ["1", "F1", "C"]   # Categories
+option_2 = ["2", "F2", "P"]   # Priorities
+option_3 = ["3", "F3", "R"]   # Rotation rules
+option_4 = ["4", "F4", "S"]   # Segue rules
+option_5 = ["5", "F5", "A"]   # Artist/title/album rules
+option_6 = ["6", "F6", "H"]   # Characteristic rules
+option_7 = ["7", "F7", "T"]   # Twofer/theme/timing
+option_8 = ["8", "F8", "O"]   # Policy assignments
+option_9 = ["9", "F9", "N"]   # Print rules/policies
+
+[rotation_rules_menu]
+option_1 = ["1", "F1", "M"]   # Minimum-maximum separation
+option_2 = ["2", "F2", "R"]   # Rotation/play window
+option_3 = ["3", "F3", "Y"]   # Yesterday rules
+option_4 = ["4", "F4", "P"]   # Prior day rules
+option_5 = ["5", "F5", "A"]   # AM/PM drive protection
+option_6 = ["6", "F6", "D"]   # Define station dayparts
+option_7 = ["7", "F7", "S"]   # Standard dayparting
+
+[segue_rules_menu]
+option_1 = ["1", "F1", "E"]   # Energy
+option_2 = ["2", "F2", "M"]   # Mood
+option_3 = ["3", "F3", "T"]   # Tempo
+option_4 = ["4", "F4", "X"]   # Texture
+option_5 = ["5", "F5", "B"]   # Beats per minute
+
+[artist_rules_menu]
+option_1 = ["1", "F1", "A"]   # Artist/title/album separation
+option_2 = ["2", "F2", "S"]   # Special artist separation
+option_3 = ["3", "F3", "G"]   # Artist group separation
+option_4 = ["4", "F4", "E"]   # Edit artist name/notes
+
+[characteristic_rules_menu]
+option_1 = ["1", "F1", "S"]   # Sound code
+option_2 = ["2", "F2", "R"]   # Role
+option_3 = ["3", "F3", "T"]   # Type
+option_4 = ["4", "F4", "E"]   # Era
+option_5 = ["5", "F5", "C"]   # Content quota
+option_6 = ["6", "F6", "M"]   # Media protection
+
+[clocks_menu]
+option_1 = ["1", "F1", "E"]   # Edit/delete clocks
+option_2 = ["2", "F2", "D"]   # Add clocks
+option_3 = ["3", "F3", "A"]   # Clock assignments
+option_4 = ["4", "F4", "P"]   # Print clocks
+option_5 = ["5", "F5", "B"]   # Breaknotes
+option_6 = ["6", "F6", "C"]   # Clock parameters
+
+[schedulers_menu]
+option_1 = ["1", "F1", "D"]   # Day scheduler
+option_2 = ["2", "F2", "M"]   # Manual scheduler
+option_3 = ["3", "F3", "N"]   # Not-scheduled report
+option_4 = ["4", "F4", "U"]   # Unscheduler
+option_5 = ["5", "F5", "A"]   # Audit trail
+
+[utilities_menu]
+option_1 = ["1", "F1", "S"]   # Station parameters
+option_2 = ["2", "F2", "I"]   # Import/export
+option_3 = ["3", "F3", "P"]   # Print setup
+option_4 = ["4", "F4", "R"]   # Repeat hours
+option_5 = ["5", "F5", "O"]   # Other stations
+option_6 = ["6", "F6", "T"]   # Stations
+option_7 = ["7", "F7", "W"]   # Users (who may join)
+
+[import_export_menu]
+option_1 = ["1", "F1", "I"]   # Import
+option_2 = ["2", "F2", "E"]   # Export
+
+[other_stations_menu]
+option_1 = ["1", "F1", "S"]   # Copy songs
+option_2 = ["2", "F2", "C"]   # Copy clocks
+option_3 = ["3", "F3", "R"]   # Simulcast or repeat
+
+[library_utilities_menu]
+option_1 = ["1", "F1", "P"]   # Library parameters
+option_2 = ["2", "F2", "F"]   # Custom field ordering
+option_3 = ["3", "F3", "A"]   # Available ID numbers
+option_4 = ["4", "F4", "N"]   # Note reports
+option_5 = ["5", "F5", "E"]   # Edit artist name/notes
+
+# Field orders. F5 makes the order under the cursor the standard one.
+[field_orders]
+formats = ["F4"]
+clear_design = ["F6"]
+
+[field_order_edit]
+
+# Delete songs.
+[delete_songs]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+get_category = ["F6"]
+get_list = ["Alt-G"]
+
+[copy_songs]   # Tab and the arrows reach the Copy into column
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+get_category = ["F6"]
+get_list = ["Alt-G"]
+
+# Backup/restore.
+[backup_menu]
+option_1 = ["1", "F1", "B"]   # Back up now
+option_2 = ["2", "F2", "O"]   # Backup options
+option_3 = ["3", "F3", "R"]   # Restore
+
+# The station list.
+[stations]
+move = ["Alt-M"]
+archive = ["F5"]
+
+[analysis_menu]
+option_1 = ["1", "F1", "H"]   # Historical analysis
+option_2 = ["2", "F2", "P"]   # Projected turnovers
+option_3 = ["3", "F3", "L"]   # Library statistics
+option_4 = ["4", "F4", "C"]   # Category play analysis
+option_5 = ["5", "F5", "E"]   # Category exposure
+
+[historical_menu]
+option_1 = ["1", "F1", "H"]   # History map
+option_2 = ["2", "F2", "F"]   # Frequency graph
+option_3 = ["3", "F3", "D"]   # Daypart distribution
+option_4 = ["4", "F4", "M"]   # Most frequently played
+option_5 = ["5", "F5", "R"]   # Rotation history
+option_6 = ["6", "F6", "A"]   # Artist/title analyses
+option_7 = ["7", "F7", "S"]   # Schedule composition
+
+# Library statistics and its submenus.
+[library_stats_menu]
+option_1 = ["1", "F1", "S"]   # Segue coding
+option_2 = ["2", "F2", "A"]   # Artist distribution
+option_3 = ["3", "F3", "C"]   # Characteristic coding
+option_4 = ["4", "F4", "F"]   # Freshen computations
+
+[segue_stats_menu]
+option_1 = ["1", "F1", "E"]   # Energy
+option_2 = ["2", "F2", "M"]   # Mood
+option_3 = ["3", "F3", "T"]   # Tempo
+option_4 = ["4", "F4", "X"]   # Texture
+option_5 = ["5", "F5", "B"]   # Beats per minute
+
+[artist_stats_menu]
+option_1 = ["1", "F1", "A"]   # Artist
+option_2 = ["2", "F2", "G"]   # Artist group
+
+[code_stats_menu]
+option_1 = ["1", "F1", "S"]   # Sound code
+option_2 = ["2", "F2", "R"]   # Role
+option_3 = ["3", "F3", "T"]   # Type
+option_4 = ["4", "F4", "E"]   # Era
+option_5 = ["5", "F5", "C"]   # Content
+option_6 = ["6", "F6", "O"]   # Opener
+option_7 = ["7", "F7", "U"]   # Runtime
+option_8 = ["8", "F8", "M"]   # Media
+
+# Print the log's formats.
+[log_formats_menu]
+option_1 = ["1", "F1"]        # Format 1
+option_2 = ["2", "F2"]        # Format 2
+option_3 = ["3", "F3"]        # Format 3
+option_4 = ["4", "F4", "W"]   # Work sheet
+
+[changer_menu]
+option_1 = ["1", "F1", "A"]   # Add
+option_2 = ["2", "F2", "D"]   # Delete
+option_3 = ["3", "F3", "R"]   # Replace
+option_4 = ["4", "F4", "G"]   # Get a saved list
+
+[placeholder]
+
+# Notes and the mass changer.
+[notes_window]
+
+[notes_list]
+audit = ["F7"]
+
+[note_reports]   # F5 (pick_list) opens every note
+
+[mass_changer]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+get_category = ["F6"]
+get_list = ["Alt-G"]
+
+[artists]
+artist_notes = ["F10"]
+
+[artist_info]
+prev_policy = ["F3"]
+next_policy = ["F4"]
+artist_notes = ["F10"]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+
+# Themes and twofers.
+[themes]
+find_name = ["F3"]
+find_number = ["F4"]
+
+# Floating rules; F5 opens the floating priorities.
+[float_grid]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+
+[special_grid]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+prev_policy = ["F3"]
+next_policy = ["F4"]
+
+# Print the log.
+[print_log]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+log_grid = ["F3"]
+formats = ["F4"]
+copy_formats = ["Alt-C"]
+
+[log_grid]
+copy_above = ["F3"]
+copy_left = ["F4"]
+copy_row = ["F8"]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+
+[log_design]
+backspace = ["Backspace"]
+clear_field = ["Ctrl-U"]
+clear_design = ["F6"]
+punctuation = ["F7"]
+
+[log_punct]
+backspace = ["Backspace"]
+clear_field = ["Ctrl-U"]
+clear_design = ["F6"]
+
+[log_lines]
+clear_field = ["Alt-F10", "Ctrl-U"]
+
+# Reports. Typing a category, `!` or `*` sets a row's input.
+[reports]
+formats = ["F4"]
+copy_formats = ["Alt-C"]
+clear_design = ["F6"]
+get_list = ["Alt-G"]
+type_list = ["F3"]
+
+[report_levels]
+
+# Utilities → Import: a song file in another layout (SPEC section 28).
+[import_map]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+
+# Utilities → Print setup.
+[print_setup]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+
+[search]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+get_list = ["Alt-G"]
+
+# Browse.
+[browse_request]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+clear_request = ["F6"]
+sort_order = ["F7"]
+save_request = ["Ctrl-S"]
+get_request = ["Ctrl-G"]
+get_list = ["Alt-G"]
+
+[browse_list]
+rebrowse = ["F5"]
+move = ["Alt-M"]
+mark_block = ["Alt-B"]
+clear_block = ["Ctrl-B"]
+get_list = ["Alt-G"]
+save_list = ["Alt-S"]
+changer = ["F10"]
+
+# Analyses.
+[report]
+
+[frequency_graph]
+prev_item = ["F3"]
+next_item = ["F4"]
+scale_down = ["F5"]
+scale_up = ["F6"]
+
+[turnovers]
+freshen = ["F7"]
+hypothetical = ["F5"]
+
+[library_stats]
+prev_item = ["F3", "PgUp"]
+next_item = ["F4", "PgDn"]
+
+[ranking]
+
+[form]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+
+[doctor]
+finish = ["Esc"]
+
+[help]
+[confirm]
+
+[prompt]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+
+[pick]
+
+[song_card]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+history = ["F7"]
+toggle_autosave = ["Alt-F2", "Ctrl-A"]
+delete_history = ["Alt-F7", "Ctrl-D"]
+delete_song = ["Ctrl-Delete"]
+save_list = ["Alt-S"]
+song_notes = ["F3"]
+artist_notes = ["F4"]
+song_themes = ["F8"]
+future_moves = ["Alt-F"]
+alternate = ["Alt-A"]
+additional_info = ["F6"]
+chart_info = ["Alt-C"]
+research = ["Alt-R"]
+
+[list]
+[edit_list]
+
+[reorder]
+kick = ["F3"]
+shuffle = ["F4"]
+spread = ["F5"]
+move = ["Alt-M"]
+
+[toggle_grid]
+copy_above = ["F3"]
+copy_left = ["F4"]
+copy_row = ["F8"]
+
+[text_grid]
+copy_above = ["F3"]
+copy_left = ["F4"]
+copy_row = ["F8"]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+analysis = ["F6"]   # code tables and AM/PM drive
+
+[station_dayparts]
+copy_above = ["F3"]
+copy_left = ["F4"]
+copy_row = ["F8"]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+analysis = ["F6"]
+daypart_regions = ["F5"]
+
+[assignment_grid]
+copy_above = ["F3"]
+copy_left = ["F4"]
+copy_row = ["F8"]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+grid_name = ["Alt-N"]
+copy_grid = ["Alt-C"]
+
+# Policy screens: F3 / F4 previous / next policy.
+[tempo_grid]
+preferred = ["F8"]
+copy_normal_preferred = ["Alt-F8", "Ctrl-F"]
+prev_policy = ["F3"]
+next_policy = ["F4"]
+analysis = ["F6"]
+
+[texture_grid]
+preferred = ["F8"]
+copy_normal_preferred = ["Alt-F8", "Ctrl-F"]
+prev_policy = ["F3"]
+next_policy = ["F4"]
+analysis = ["F6"]
+grid_name = ["F5"]   # the name of the texture on the cursor's row (Q-158)
+
+[code_table]   # type and era
+preferred = ["F8"]
+copy_normal_preferred = ["Alt-F8", "Ctrl-F"]
+prev_policy = ["F3"]
+next_policy = ["F4"]
+analysis = ["F6"]
+grid_name = ["F5"]   # the name of the code on the cursor's row (Q-158)
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+
+[categories]
+prev_policy = ["F3"]
+next_policy = ["F4"]
+dayparted = ["Alt-D"]
+analysis = ["F6"]   # projected turnovers
+pass_order = ["F5"]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+
+[policy_grid]
+copy_above = ["F3"]
+copy_left = ["F4"]
+copy_row = ["F8"]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+policy_names = ["F5"]
+copy_policy = ["Alt-C"]
+
+[no_repeat_grid]
+copy_above = ["F3"]
+copy_left = ["F4"]
+copy_row = ["F8"]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+week_start = ["F5"]
+
+[packets]
+kick = ["F3"]
+move = ["Alt-M"]
+
+[policy_rule_grid]   # rule tables with no preferred variant
+prev_policy = ["F3"]
+next_policy = ["F4"]
+prior_days = ["F5"]
+analysis = ["F6"]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+
+[rule_grid]   # rules typed into a table with a preferred variant
+preferred = ["F8"]
+copy_normal_preferred = ["Alt-F8", "Ctrl-F"]
+prev_policy = ["F3"]
+next_policy = ["F4"]
+analysis = ["F6"]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+
+[code_rules]   # artist groups, sound codes, roles; Insert adds a code
+preferred = ["F8"]
+copy_normal_preferred = ["Alt-F8", "Ctrl-F"]
+prev_policy = ["F3"]
+next_policy = ["F4"]
+analysis = ["F6"]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+
+[special_artists]   # Insert types a name, F5 (pick_list) picks one
+prev_policy = ["F3"]
+next_policy = ["F4"]
+analysis = ["F6"]
+play_history = ["Alt-F7", "Ctrl-Y"]   # Alt-F7 is taken by GNOME (Q-30)
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+
+[region_grid]
+copy_above = ["F3"]
+copy_left = ["F4"]
+copy_row = ["F8"]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+region_rules = ["F5"]
+analysis = ["F6"]
+
+[rule_form]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+preferred = ["F8"]
+copy_normal_preferred = ["Alt-F8", "Ctrl-F"]
+prev_policy = ["F3"]
+next_policy = ["F4"]
+analysis = ["F6"]
+
+[priorities]
+edit_rule = ["F5"]   # the rule under the cursor's own screen
+move = ["Alt-M"]
+copy_list = ["Alt-F8", "Ctrl-F"]
+prev_policy = ["F3"]
+next_policy = ["F4"]
+analysis = ["F6"]   # projected turnovers
+
+[clock_editor]
+move = ["Alt-M"]
+cycle = ["F6"]
+where_used = ["F7"]
+position_rules = ["F8"]   # the power screen
+use_policy = ["Alt-O"]
+floating_rules = ["F3"]
+clock_analysis = ["F4"]
+
+[day_scheduler]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+start = ["F10"]
+pass_order = ["F3"]
+segue_across = ["F4"]
+rolling_themes = ["F8"]
+daylight = ["F5"]
+
+[manual_scheduler]
+next_violation = ["Alt-F4", "V"]
+prev_hour = ["F3"]
+next_hour = ["F4"]
+hour_top = ["Alt-F3"]
+go_to = ["F10"]
+cycle = ["F6"]
+history = ["F7"]
+columns = ["F8"]
+columns_1 = ["Alt-1"]
+columns_2 = ["Alt-2"]
+columns_3 = ["Alt-3"]
+columns_4 = ["Alt-4"]
+test_bar = ["?"]
+rested = ["K"]
+stack = ["N"]
+other_level = ["S"]
+find = ["C"]
+unschedule = ["U"]
+swap = ["J"]
+move = ["Alt-M"]
+breaknote = ["B"]
+restore = ["O"]
+restore_hour = ["Alt-O"]
+restore_day = ["Ctrl-O"]
+four_hour = ["4"]
+split = ["X"]
+reconcile = ["R"]
+song_notes = ["L"]
+artist_notes = ["A"]
+theme_songs = ["T"]
+twofer_songs = ["2"]
+columns_5 = ["Alt-5"]    # flow graphs 5 and 6
+columns_6 = ["Alt-6"]
+q_filter = ["Q"]
+graphs = ["Alt-F8", "G"] # Alt-F8 is taken by GNOME (Q-30)
+diggable = ["D"]
+manual_params = ["P"]
+get_list = ["Alt-G"]
+
+# The criteria form. F5 in the artist field lists the artists.
+[criteria]
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+
+[four_hour]
+prev_hour = ["F3", "Left"]
+next_hour = ["F4", "Right"]
+hour_top = ["Alt-F3"]
+cycle = ["F6"]
+history = ["F7"]
+columns = ["F8"]
+columns_1 = ["Alt-1"]
+columns_2 = ["Alt-2"]
+columns_3 = ["Alt-3"]
+columns_4 = ["Alt-4"]
+columns_5 = ["Alt-5"]
+columns_6 = ["Alt-6"]
+columns_7 = ["Alt-7"]
+columns_8 = ["Alt-8"]
+unschedule = ["U"]
+swap = ["J"]
+restore = ["O"]
+restore_hour = ["Alt-O"]
+restore_day = ["Ctrl-O"]
+
+[split_view]   # the date field types in place
+backspace = ["Backspace"]
+clear_field = ["Alt-F10", "Ctrl-U"]
+prev_hour = ["F3"]
+next_hour = ["F4"]
+hour_top = ["Alt-F3"]
+go_to = ["F10"]
+cycle = ["F6"]
+history = ["F7"]
+columns = ["F8"]
+columns_1 = ["Alt-1"]
+columns_2 = ["Alt-2"]
+columns_3 = ["Alt-3"]
+columns_4 = ["Alt-4"]
+
+[reconcile]
+backspace = ["Backspace"]
+clear_field = ["Ctrl-U"]
+prev_hour = ["F3"]
+next_hour = ["F4"]
+hour_top = ["Alt-F3"]
+go_to = ["F10"]
+cycle = ["F6"]
+history = ["F7"]
+unschedule = ["Alt-U"]
+delete_position = ["Alt-D"]
+insert_position = ["Alt-I"]
+move = ["Alt-M"]
+restore_hour = ["Alt-O"]
+restore_day = ["Ctrl-O"]
+
+[candidates]
+test_bar = ["?"]
+
+[leave_day]
+discard = ["F3"]
+
+[audit_trail]
+find = ["F5"]
+find_next = ["F4"]
+find_prev = ["F3"]
+analysis = ["F6"]   # the schedule summary
+
+[history_map]
+prev_item = ["F3"]
+next_item = ["F4"]

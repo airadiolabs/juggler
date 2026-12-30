@@ -1,0 +1,19 @@
+# JUGGLER theme: classic. Screen code names roles; this file gives them colors.
+name = "classic"
+font = "ibm-plex-mono"
+
+[colors]
+list_bg = "#000000"      # list background
+panel_bg = "#0000AA"     # menu, form and bar background
+body = "#00AAAA"         # body text
+bright = "#55FFFF"       # bright text
+title_fg = "#FFFFFF"     # title bar and column header text
+title_bg = "#AA0000"     # title bar and column header background
+label = "#FFFF55"        # field label, key name in legend
+cursor_fg = "#000000"    # cursor bar text
+cursor_bg = "#AAAAAA"    # cursor bar
+warning = "#FF5555"      # warning, rule violation
+dim = "#555555"          # dim text, unscheduled
+white = "#FFFFFF"        # plain white
+field_bg = "#8A8A00"     # input field band (olive)
+event_bg = "#55FF55"     # breaknote band in a schedule (green)

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=JUGGLER
+Comment=Music scheduling for radio
+Exec=juggler
+Icon=com.airadiolabs.juggler
+Terminal=false
+Categories=AudioVideo;Audio;
+Keywords=radio;music;schedule;log;
+StartupWMClass=com.airadiolabs.juggler

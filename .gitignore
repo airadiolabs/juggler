@@ -1,0 +1,6 @@
+/target
+# Documents from outside the project are never committed (CLAUDE.md).
+*.pdf
+/spikes/*/target
+spike-*.csv
+spike-*.log

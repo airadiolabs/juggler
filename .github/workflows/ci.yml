@@ -1,0 +1,37 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        # The development machines are arm64; most CI runners are x86_64. Both must pass.
+        os: [ubuntu-24.04, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Rust toolchain
+        run: |
+          rustup update stable --no-self-update
+          rustup default stable
+          rustup component add rustfmt clippy
+      - uses: Swatinem/rust-cache@v2
+      - name: Format
+        run: cargo fmt --all --check
+      - name: Clippy
+        run: cargo clippy --workspace --all-targets -- -D warnings
+      - name: Tests
+        # Tests that need a real display are not part of the suite; they run locally
+        # (juggler doctor, spikes/grid).
+        run: cargo test --workspace
+      - name: Key-to-repaint benchmark (in-memory backend, fails above 16 ms p99)
+        run: cargo bench -p juggler-ui --bench latency
+      - name: Engine benchmarks (one day ≤ 100 ms, candidate list ≤ 5 ms)
+        run: cargo bench -p juggler-core --bench engine

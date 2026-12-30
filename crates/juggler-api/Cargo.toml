@@ -1,0 +1,17 @@
+[package]
+name = "juggler-api"
+description = "JUGGLER HTTP API: log out and as-run in, served beside the app (SPEC section 18)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+juggler-core.workspace = true
+juggler-store.workspace = true
+tiny_http.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

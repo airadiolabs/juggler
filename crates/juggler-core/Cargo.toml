@@ -1,0 +1,19 @@
+[package]
+name = "juggler-core"
+description = "JUGGLER domain types and engine. No I/O, no clock, no global RNG."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+# Derives only: the types travel between programs sharing a station (SPEC section 22).
+serde.workspace = true
+
+[lints]
+workspace = true
+
+[[bench]]
+name = "engine"
+harness = false

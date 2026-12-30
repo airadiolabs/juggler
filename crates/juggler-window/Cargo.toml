@@ -1,0 +1,27 @@
+[package]
+name = "juggler-window"
+description = "JUGGLER desktop window: receives raw keys and draws the cell grid on the GPU with the bundled font."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+juggler-ui.workspace = true
+juggler-store.workspace = true
+winit.workspace = true
+wgpu.workspace = true
+fontdue.workspace = true
+pollster.workspace = true
+bytemuck.workspace = true
+raw-window-handle.workspace = true
+
+[target.'cfg(target_os = "linux")'.dependencies]
+wayland-client.workspace = true
+libc.workspace = true
+wayland-backend.workspace = true
+wayland-protocols.workspace = true
+
+[lints]
+workspace = true

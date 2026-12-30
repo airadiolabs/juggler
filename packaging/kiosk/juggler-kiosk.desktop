@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=JUGGLER
+Comment=JUGGLER as its own session, with no desktop behind it
+# -d: no client-side decorations. No -s: cage does not switch VTs, so Ctrl-Alt-Fn reach the app.
+# Esc on the main menu ends the app, which ends the session and returns to the login screen.
+Exec=cage -d -- juggler --kiosk
+TryExec=cage
+Type=Application
+DesktopNames=juggler
